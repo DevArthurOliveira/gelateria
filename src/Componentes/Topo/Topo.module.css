@@ -1,0 +1,56 @@
+.topo {
+    width: 100%;
+    padding: 0px 20px;
+    background-color: #f9db79;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    top:0;
+    z-index: 1;
+}
+
+.topo div {
+    max-width: 1024px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+
+    
+}
+
+.logoImg {
+    width: 100px;
+    height: 100px;
+}
+
+.topo div nav {
+    padding: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:40px;
+}
+
+.link {
+    font-size: 18px;
+    color:#000000;
+    text-decoration: none;
+    font-weight: 600;
+}
+.link:hover{
+    color: #838383;
+}
+
+
+@media (max-width:550px){
+    .topo div {
+        flex-direction: column;
+    }
+
+
+    .topo div nav {
+        border-top: 1px solid #000000;
+    }
+}

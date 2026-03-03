@@ -1,0 +1,55 @@
+.rodape {
+    width: 100%;
+    background-color: #000000;
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    flex-direction: column;
+  
+}
+.logoImg {
+    width: 100px;
+    height: 100px;
+}
+
+.containerTexto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1024px;
+    width: 100%;
+    padding: 70px 50px;
+    margin: 0 auto;
+}
+
+.containerTexto div {
+    width: 20%;
+    height: 100px;
+    color:#ffffff;
+    text-align: start;
+}
+
+.containerTexto h3 {
+    font-size: 18px;
+}
+
+.containerTexto p {
+    font-size: 15px;
+}
+
+.dev {
+    color:#ffffff;
+    text-align: center;
+    font-size: 15px;
+    padding:20px;
+}
+
+@media (max-width:768px){
+    .containerTexto {
+        flex-direction: column;
+    }
+    .containerTexto div {
+        text-align: center;
+        width: auto;
+    }
+}
